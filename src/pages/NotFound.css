@@ -1,0 +1,28 @@
+/* Styles for NotFound page animation */
+.notfound-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.notfound-container {
+  width: 320px; /* default size */
+  max-width: 90vw;
+}
+
+.notfound-lottie {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Larger sizes on wider screens */
+@media (min-width: 768px) {
+  .notfound-container { width: 420px; }
+}
+
+@media (min-width: 1200px) {
+  .notfound-container { width: 720px; }
+}

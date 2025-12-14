@@ -1,0 +1,94 @@
+/* 🌸 FONDO */
+body {
+    font-family: poppins, sans-serif;
+  min-height: 100vh;
+  background-image: url("../assets/fondo-rosa-4.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ✨ GLASS CARD */
+.glass-card {
+    animation:bounceInDown;
+    animation-duration: 1s;
+  background: var(--glass-bg);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid var(--glass-border);
+  border-radius: 20px;
+  box-shadow: var(--shadow-soft);
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 400px;
+  color: var(--white);
+}
+
+/* 🩷 TITULOS */
+.title {
+  color: var(--c-500);
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: var(--c-50);
+}
+
+/* 📩 INPUT */
+.form-control {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid var(--glass-border);
+  color: white;
+  border-radius: 12px;
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.form-control:focus {
+  box-shadow: none;
+  border-color: var(--c-400);
+  background: rgba(255, 255, 255, 0.25);
+  color: white;
+}
+
+/* 💌 BOTÓN */
+.btn-magic {
+  background: linear-gradient(135deg, var(--c-400), var(--c-600));
+  border: none;
+  border-radius: 14px;
+  padding: 0.6rem;
+  font-weight: 600;
+  color: white;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-magic:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(240, 81, 118, 0.4);
+}
+
+/* 🔐 ICON */
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--c-300), var(--c-500));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  font-size: 1.5rem;
+}
+
+/* 📎 FOOTER TEXT */
+.footer-text {
+  font-size: 0.75rem;
+  color: var(--c-100);
+}
